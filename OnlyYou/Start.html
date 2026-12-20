@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>OnlyYou · Старт</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#242126;background:#f6f2eb;font:17px/1.53 "Segoe UI",system-ui,sans-serif}
+main{width:min(1120px,92%);margin:0 auto 54px}header,.row,nav,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:24px 0;border-bottom:1px solid #cfc8c0}strong{font-size:23px;letter-spacing:-.7px}b{font-weight:600}
+.mark{display:inline-block;width:25px;height:24px;margin-right:10px;border:7px solid #f66548;border-radius:50% 50% 50% 5%;transform:rotate(-30deg);vertical-align:-3px}
+nav a,.button,button{padding:10px 18px;font:600 16px "Segoe UI",system-ui,sans-serif;cursor:pointer;border:0;border-radius:26px;white-space:nowrap;display:inline-block;text-decoration:none}
+a{color:inherit;text-underline-offset:4px}nav a:hover,nav a.active{background:#242126;color:white}
+h1{font:normal clamp(44px,6.1vw,76px)/1.07 Georgia,serif;letter-spacing:-.045em;margin:28px 0 16px}i{color:#ab3927}
+p{margin:0 0 20px;max-width:780px}article{display:none}article.active{display:block}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0 18px}
+.item{border-top:1px solid #cfc8c0;padding:16px 21px 5px 0}.item p{font-size:16px;margin:5px 0}h3{font-size:20px;margin:8px 0;letter-spacing:-.5px}
+.no{font:italic 24px Georgia;color:#ad3625}section{border-radius:16px;background:#28212f;color:#fff9ef;padding:24px 29px;margin:14px 0}section small{color:#d9edae;letter-spacing:.13em;font-weight:600;font-size:12px}
+section p{font:22px/1.38 Georgia,serif;max-width:960px;margin:12px 0}
+button,.button{background:#dcf6ad;color:#251e27}button:hover,.button:hover{background:#f89479}
+.bar a{font-size:15px}.bar{justify-content:flex-start;gap:26px;margin:22px 0}small{font-size:14px}footer{margin-top:24px;padding-top:12px;border-top:1px solid #d5c9bf;font-size:14px;color:#625b64}
+@media(max-width:770px){.grid{grid-template-columns:1fr;gap:5px}nav{gap:4px}nav a{font-size:14px;padding:8px}main{width:91%}section{padding:20px}section p{font-size:19px}.item{padding:10px 0 5px}.bar{gap:12px}h1{font-size:44px}}
+</style></head>
+<body><main><header><strong><span class="mark"></span>Only<span style="font:italic 25px Georgia;color:#ad3625">You</span></strong><nav><a href="#start">Старт</a><a href="#look">Персонаж</a><a href="#reel">Ролик</a><a href="#help">Помощь</a></nav></header>
+<article id="start">
+<h1>Вы в главной <i>роли.</i></h1>
+<p>Один раз соберите свой образ из любимых фотографий. Дальше выбирайте видео и пишите в чат, кого заменить. Исходный звук останется в ролике.</p>
+<div class="grid">
+<div class="item"><span class="no">01</span><h3>Откройте папку</h3><p>В приложении ChatGPT / Codex выберите локальный проект и папку OnlyYou с файлом AGENTS.md.</p></div>
+<div class="item"><span class="no">02</span><h3>Начните чат</h3><p>Скопируйте сообщение ниже. Отправьте его в чате этой папки. Помощник проверит компьютер.</p></div>
+<div class="item"><span class="no">03</span><h3>Подключите KIE</h3><p>Создайте личный ключ без привязки к IP. По подсказке в чате вставьте его в окно «Ключ KIE» и сохраните.</p></div>
+</div>
+<section><div class="row"><small>ПЕРВОЕ СООБЩЕНИЕ</small><button>Скопировать</button></div><p>Прочитай AGENTS.md в этой папке и инициализируй OnlyYou. Проверь инструменты, помоги подключить мой KIE и запроси материалы для первого персонажа. Если студия уже настроена, покажи мои образы и продолжи с последнего шага.</p></section>
+<div class="bar"><a href="https://kie.ai/api-key">Получить ключ KIE ↗</a><a href="https://kie.ai/pricing">Тарифы ↗</a><a href="https://developers.openai.com/codex/app/">Приложение ↗</a><a href="#look">Какие фото выбрать →</a></div>
+</article>
+<article id="look"><h1>Ваш <i>образ.</i></h1>
+<p>Возьмите 6–10 фото одного периода и, если есть, короткое видео с поворотом головы. Прикрепите их к чату. Для файлов больше 45 МБ или при ошибке загрузки откройте ссылку от помощника на 01_Inbox/Персонаж 1 или папку с вашим именем. Положите туда материалы и напишите «Готово».</p>
+<div class="grid"><div class="item"><span class="no">01</span><h3>Лицо</h3><p>Прямой взгляд, улыбка, оба поворота и профиль. Важно видеть брови, форму губ и линию челюсти.</p></div>
+<div class="item"><span class="no">02</span><h3>Свет и волосы</h3><p>Дневной свет, видны пробор, корни и длина. Выбирайте любимую ретушь без фильтров, меняющих форму лица от снимка к снимку.</p></div>
+<div class="item"><span class="no">03</span><h3>Силуэт</h3><p>Спереди и сбоку, в полный рост, в удобной повседневной одежде. Снимайте с расстояния, без широкоугольного искажения.</p></div></div>
+<section><div class="row"><small>ПЕРСОНАЖ</small><button>Скопировать</button></div><p>Собери мой образ по этим материалам. Предложи имя версии, покажи анфас, профиль, улыбку и фигуру в одной подборке. Спроси, что исправить, прежде чем закрепить образ.</p></section>
+<section><div class="row"><small>ЕЩЁ ОДНА ВЕРСИЯ</small><button>Скопировать</button></div><p>Добавь мне версию с тёмными волосами по новым фото. Лицо, улыбку и пропорции сохрани. Первую версию оставь для других роликов.</p></section>
+<a href="#reel">Перейти к ролику →</a></article>
+<article id="reel"><h1>Ваш первый <i>ролик.</i></h1><p>Прикрепите короткий MP4 или MOV. Укажите человека по одежде и позиции в начале сцены. Если образов несколько, назовите нужный. Помощник покажет баланс и оценку в кредитах KIE. Если план дороже 250 кредитов, он спросит о запуске. Вы можете отключить этот вопрос.</p>
+<section><div class="row"><small>ЗАМЕНА ГЕРОИНИ</small><button>Скопировать</button></div><p>Замени девушку слева в белой рубашке на мой утверждённый образ. Больше ничего не меняй. Сохрани движения, одежду, фон, текст и звук. Покажи оценку и баланс KIE.</p></section>
+<section><div class="row"><small>ЛОКАЛЬНАЯ ПРАВКА</small><button>Скопировать</button></div><p>На третьей секунде проверь кисть у лица. Исправь только этот участок, остальной дубль сохрани. Если понадобится платный запуск, сообщи стоимость.</p></section>
+<p>Готовые MP4 появятся в <a href="./04_Ready/">04_Ready</a>. Проверьте начало, повороты, надписи и последний кадр.</p></article>
+<article id="help"><h1>Если возник <i>вопрос.</i></h1>
+<h3>Чат не видит папку</h3><p>Распакуйте ZIP полностью. Подключите папку с AGENTS.md как основную в локальном проекте ChatGPT / Codex. Нужен помощник с доступом к файлам, запуску программ и интернету.</p>
+<h3>Нет окна для ввода ключа</h3><p>После проверки Python откройте Key.cmd на Windows или Key.command на Mac. Если система блокирует запуск, попросите помощника открыть форму через Python. Ключ в обычном сообщении останется в истории.</p>
+<h3>Сменили компьютер</h3><p>Перенесите рабочую папку целиком по защищённому каналу и настройте свой ключ заново. Другим людям отправляйте только исходный чистый архив.</p>
+<section><div class="row"><small>ПРОДОЛЖИТЬ</small><button>Скопировать</button></div><p>Прочитай AGENTS.md и каталог студии. Найди мой последний ролик, проверь сохранённый статус и продолжи без повторного списания.</p></section></article>
+<footer>OnlyYou &nbsp; / &nbsp; <a href="https://www.instagram.com/annloves_you/">Аня · @annloves_you</a> &nbsp; / &nbsp; 1.0 &nbsp; · &nbsp; Эта страница работает локально. Команды отправляйте в чате проекта. Ключ сюда вводить не нужно.</footer>
+</main><script>
+function choose(){let id=location.hash.slice(1);if(!['start','look','reel','help'].includes(id))id='start';
+for(const el of document.querySelectorAll('article,nav a'))el.classList.toggle('active',el.id===id||el.hash==='#'+id);window.scrollTo(0,0)}
+window.onhashchange=choose;choose();
+for(const b of document.querySelectorAll('button')) b.onclick=async()=>{let p=b.closest('section').querySelector('p');try{await navigator.clipboard.writeText(p.textContent);b.textContent='Скопировано'}catch(e){let s=window.getSelection(),r=document.createRange();r.selectNodeContents(p);s.removeAllRanges();s.addRange(r);b.textContent='Нажмите Ctrl+C / ⌘C'}setTimeout(()=>b.textContent='Скопировать',3500)};
+</script></body></html>

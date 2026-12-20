@@ -1,0 +1,16 @@
+01_Inbox/*
+02_Cast/*
+03_Reels/*
+04_Ready/*
+00_Studio/*
+!*/README.md
+__pycache__/
+*.pyc
+.env*
+*.dpapi
+tools/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+*.zip
